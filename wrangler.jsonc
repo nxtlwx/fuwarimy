@@ -2,7 +2,7 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "fuwarimy",
   "compatibility_date": "2026-12-11",
-  "assets": {
+  "": {
     "directory": "./dist"
   }
 }
