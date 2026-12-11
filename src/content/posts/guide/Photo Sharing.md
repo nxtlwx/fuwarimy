@@ -2,7 +2,7 @@
 title: "Photo Sharing: Part 1"
 published: 2026-12-11
 description: "图片共享第一期。"
-image: "/dfyec.jpg"
+image: "./dfyec.jpg"
 tags: ["自己", "photo", "分享", "图片"]
 category: 分享
 draft: false

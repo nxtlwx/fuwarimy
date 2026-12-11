@@ -2,7 +2,7 @@
 title: Nginx Reverse Proxy Configuration
 published: 2026-12-11
 description: "Nginx 统一 443 入口、WebSocket、XHTTP 与 gRPC 反向代理配置及踩坑记录。"
-image: "/fll.jpg"
+image: "./fll.jpg"
 tags: ["自己", "配置", "反向代理", "Nginx"]
 category: 配置
 draft: false
